@@ -1,0 +1,16 @@
+{
+  "location": {
+    "label": "Your City, ST",
+    "latitude": 0,
+    "longitude": 0,
+    "timezone": "America/New_York"
+  },
+  "dailyStartYear": 2025,
+  "groups": {
+    "Food": ["Deli", "Breakfast", "Prepared Food", "Baked Goods"],
+    "Drinks": ["Energy Drinks", "Soda", "Tea and Dairy", "Coffee", "Water"],
+    "Alcohol": ["Alcohol"],
+    "Tobacco": ["Chew/snuff", "Cigs/Smoke"],
+    "Convenience": ["Ice Cream", "Candy", "Chips & Pretzels", "Misc. Groc./Health"]
+  }
+}

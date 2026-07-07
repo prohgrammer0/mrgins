@@ -1,0 +1,15 @@
+# Store spreadsheet exports + weather cache — never commit.
+data/
+
+# Local config (store location + POS category mapping).
+config.json
+
+# Compiled desktop app — embeds data/ and config.json inside the bundle.
+mrgins.app/
+/storeapp
+
+# macOS metadata.
+.DS_Store
+
+# Claude Code local settings (absolute paths, session ids).
+.claude/

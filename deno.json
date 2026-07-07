@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --watch --allow-import=cdn.sheetjs.com,jsr.io --allow-read --allow-net --allow-write=data main.ts",
+    "start": "deno run --allow-import=cdn.sheetjs.com,jsr.io --allow-read --allow-net --allow-write=data main.ts",
+    "desktop": "deno desktop --allow-import=cdn.sheetjs.com,jsr.io --allow-read --allow-net --allow-write main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@std/path": "jsr:@std/path@1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/package/xlsx.mjs"
+  }
+}

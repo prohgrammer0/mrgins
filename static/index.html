@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Store Dashboard</h1>
+      <div class="sub" id="subtitle">Loading&hellip;</div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+      <button role="tab" data-tab="dow" aria-selected="false">Day of week</button>
+      <button role="tab" data-tab="weather" aria-selected="false">Weather</button>
+    </nav>
+
+    <div class="filters">
+      <span class="presets" id="range-presets">
+        <button data-days="0" aria-pressed="true">All data</button>
+        <button data-days="90" aria-pressed="false">Last 90 days</button>
+        <button data-days="30" aria-pressed="false">Last 30 days</button>
+      </span>
+      <label for="group-select">Category</label>
+      <select id="group-select"></select>
+      <span class="spacer"></span>
+      <button id="upload-btn" type="button">Update data&hellip;</button>
+    </div>
+    <dialog id="update-dialog">
+      <h2>Update the data</h2>
+      <p class="dialog-help">
+        In Google Sheets: <strong>File &rarr; Download &rarr; Microsoft Excel (.xlsx)</strong>,
+        once per spreadsheet. Upload both files (or just the one that changed)
+        below &mdash; every tab is recognized automatically, so the file names
+        don't matter.
+      </p>
+      <ul id="sheet-status"></ul>
+      <label id="drop-zone" for="upload-input">
+        Drop Excel files here, or <u>click to choose files</u>
+        <input id="upload-input" type="file"
+          accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+          multiple>
+      </label>
+      <div id="upload-results"></div>
+      <form method="dialog"><button class="dialog-close">Done</button></form>
+    </dialog>
+
+    <main>
+      <section id="tab-overview"></section>
+      <section id="tab-dow" class="hidden"></section>
+      <section id="tab-weather" class="hidden"></section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
